@@ -165,7 +165,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Fix Horizonte's dashboard; then measure your own process before changing it.",
-      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (F11, fictional study company).",
+      "fonte": "Lab piece: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/ dashboard</a> (F11, fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -274,12 +274,12 @@
       "links": [
         {
           "t": "Laboratório Horizonte: the dashboard with no baseline (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "grafico"
         },
         {
           "t": "Copilot + Agents for Business: indicators that turn into action",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "alvo"
         },
         {

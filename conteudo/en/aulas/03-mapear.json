@@ -224,7 +224,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "The Horizonte map with the five cases ready; yours with cases you follow yourself.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ agent</a> and <a href=\"https://linnoff88-dev.github.io/ (fictional study company).",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/ agent</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/ (fictional study company).",
       "exercicios": [
         {
           "id": "e1",
@@ -333,17 +333,17 @@
       "links": [
         {
           "t": "AI Work Architect: every process has six links",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "camadas"
         },
         {
           "t": "Copilot + Agents for Business: from prompt to workflow",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "lista"
         },
         {
           "t": "Horizonte Lab: the agent's conversations (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "chat"
         }
       ]

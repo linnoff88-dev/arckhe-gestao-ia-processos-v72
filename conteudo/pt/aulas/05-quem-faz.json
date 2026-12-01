@@ -163,7 +163,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O quadro da versêo 2.0 da Horizonte; depois o do seu processo.",
-      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ de TI</a>, com os sistemas da Horizonte (empresa fictícia de estudo).",
+      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/ de TI</a>, com os sistemas da Horizonte (empresa fictícia de estudo).",
       "exercicios": [
         {
           "id": "e1",
@@ -271,17 +271,17 @@
       "links": [
         {
           "t": "Copilot + Agentes para Empresas: quando o sistema nêo tem porta",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "camadas"
         },
         {
           "t": "Arquiteto de Trabalho com IA: regra ou julgamento",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "portao"
         },
         {
           "t": "Agentes: contratar, delegar e supervisionar (G3)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/
           "icone": "robo"
         }
       ]
