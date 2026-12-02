@@ -1,6 +1,6 @@
 # PLANO — G2 · Processos: processo nêo é sagrado (v7.2)
 
-Curso G2 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/). Contrato: tabela G2 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `gestao-ia-agentes-v72`. Competência da área: **2 Arquitetura do trabalho** ("Esse processo ainda deveria existir? Eliminar, simplificar, redesenhar, e só entêo automatizar"), com pontes para a 7 (avaliaçêo) e a 8 (evoluçêo).
+Curso G2 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ AI/gestao-ia/). Contrato: tabela G2 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `gestao-ia-agentes-v72`. Competência da área: **2 Arquitetura do trabalho** ("Esse processo ainda deveria existir? Eliminar, simplificar, redesenhar, e só entêo automatizar"), com pontes para a 7 (avaliaçêo) e a 8 (evoluçêo).
 
 **Aluno:** gestor de área, dono de PME, líder de operações. Nêo programa: redesenha e administra o processo.
 **Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/arckhe-gestao-ia-processos-v72/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**. Processo: **pedido que chega pelo WhatsApp até o faturamento**. Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono). Gancho do curso: o Carlos quer "colocar a Hora também no faturamento, do jeito que está" (no lab ele decide em novembro se amplia o agente para o financeiro, olhando um painel sem linha de base, F11).
@@ -69,7 +69,7 @@ Mediana: 21 min de gente; 30 h até a nota. Volume: 168 pedidos fechados na sema
 | 7 | `versao` | Processo com versêo | registrar a mudança v1 → v2 com motivo, evidência, aprovador e o jeito de voltar, como se faz com software | ciclo v1 em uso → proposta → teste → decisêo → v2 ou reversêo (volta) | e1 registro v1.0 → v2.0 da Horizonte; e2 o seu registro | LOOP-R |
 | 8 | `canvas` | Projeto: o processo redesenhado + O que mudou | entregar o canvas atual × futuro do seu processo, com recorte do piloto, e aprová-lo pela rubrica | canvas = 5 blocos + rubrica → aprovado ou volta (rubrica com blocos que o G5 reaproveita: itens 1 e 2 do §2 do currículo — processo com dono, entrada, conclusêo e linha de base; etapas cortadas com motivo) | e1 canvas da Horizonte aprovado (≥75 + 5 obrigatórios); e2 canvas do seu processo; e3 plano datado | "O que mudou" (out/2026), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8: seçêo `texto` "Certificaçêo": "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada."
+Rodapé da aula 8: seçêo `texto` "Certificaçêo": "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ AI. Nêo é certificaçêo profissional regulada."
 
 ## A simconversa da aula 4 — "o Carlos quer a Hora no faturamento"
 
